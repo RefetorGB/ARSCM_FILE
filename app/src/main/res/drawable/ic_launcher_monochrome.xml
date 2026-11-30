@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="18" android:translateY="18" android:scaleX="3" android:scaleY="3">
+        <!-- папка с вырезанным андроидом, глазки снова залиты (evenOdd) -->
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+            android:pathData="M10,5H5c-0.9,0 -1.6,0.7 -1.6,1.6L3.4,17c0,0.9 0.7,1.6 1.6,1.6h14c0.9,0 1.6,-0.7 1.6,-1.6V8.4c0,-0.9 -0.7,-1.6 -1.6,-1.6h-7.4L10,5z M15,11.2l0.9,-1.5c0.08,-0.15 0.02,-0.33 -0.12,-0.41c-0.14,-0.07 -0.31,-0.03 -0.4,0.11l-0.9,1.56c-1.37,-0.58 -2.92,-0.58 -4.3,0L9.3,9.4c-0.09,-0.14 -0.28,-0.18 -0.42,-0.1C8.74,9.39 8.7,9.56 8.77,9.7L9.66,11.2C8.17,12.06 7.2,13.6 7.06,15.3h10.58C17.5,13.6 16.5,12.06 15,11.2z M10.45,13.25a0.58,0.58 0 1,0 -1.16,0a0.58,0.58 0 1,0 1.16,0zM15.35,13.25a0.58,0.58 0 1,0 -1.16,0a0.58,0.58 0 1,0 1.16,0z"/>
+    </group>
+</vector>
