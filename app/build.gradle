@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.arscm.explorer'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.arscm.explorer"
+        minSdk 24
+        targetSdk 33
+        versionCode 8
+        versionName "2.6"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Material 3 (Material You)
+    implementation 'com.google.android.material:material:1.9.0'
+    // Shizuku — доступ к /Android/data без root
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}
