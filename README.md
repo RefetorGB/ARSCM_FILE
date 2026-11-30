@@ -1,11 +1,4 @@
-# ARSCM 2.0 — проводник с просмотром APK и ARSC (для CodeAssist)
-
-## Как открыть в CodeAssist
-1. Распакуйте `ARSCM.zip` в папку проектов CodeAssist (обычно `/sdcard/CodeAssistProjects/` или `Android/data/com.tyron.code/files/Projects/`).
-2. В CodeAssist: **Open project** → выберите папку `ARSCM`.
-3. Запустите сборку (▶). **При первой сборке нужен интернет**: CodeAssist скачает зависимости
-   `com.google.android.material:material:1.9.0` (Material 3) и `dev.rikka.shizuku:api/provider:13.1.5`.
-4. При первом запуске выдайте «Доступ ко всем файлам» (Android 11+).
+# ARSCM 2.0 — проводник с просмотром APK и ARSC.
 
 ## Новое в 2.6 — виртуальные SD-карты
 Меню ⋮ → «Виртуальные SD-карты…» → «Создать…»: укажите имя и размер в ГБ — ARSCM «отрежет» этот кусок памяти
